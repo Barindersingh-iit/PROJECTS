@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Large media files
+audioss/
+vidos/
+unused/
+
+# Generated data
+jsons/
+new_jsons/
+data_fram.joblib
+promt.txt
+response.txt
+
+# Local models/cache
+whisper_local/
+
+# Environment variables
+.env
