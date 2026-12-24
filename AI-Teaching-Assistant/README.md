@@ -544,6 +544,8 @@ Through this project, the following concepts were explored:
 
 # 👨‍💻 Author
 
+**Barinder Singh**
+
 **Suyog Bewle**
 
 Mechanical Engineering
