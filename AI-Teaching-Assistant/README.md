@@ -546,8 +546,6 @@ Through this project, the following concepts were explored:
 
 **Barinder Singh**
 
-**Suyog Bewle**
-
 Mechanical Engineering
 IIT Ropar
 
