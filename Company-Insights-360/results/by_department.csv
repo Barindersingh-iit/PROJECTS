@@ -1,0 +1,6 @@
+department,employees,avg_salary,attrition_pct
+Sales,111,1430802.0,17.1
+Engineering,84,1472976.0,19.0
+Finance,41,1341476.0,17.1
+Marketing,39,1485846.0,7.7
+HR,25,1667120.0,24.0
