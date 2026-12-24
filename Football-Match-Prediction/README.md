@@ -2,11 +2,6 @@
 
 Predicts whether a team will win an EPL match, and checks whether recent form of **both** teams helps.
 
-## Credit
-
-This project is based on [Dataquest's football match prediction walkthrough](https://github.com/dataquestio/project-walkthroughs/tree/master/football_matches).
-The idea, the data set, the data scraping and the first random forest model come from that walkthrough.
-Their notebooks are not copied here; follow the link to see them.
 
 ## Added in this version
 
